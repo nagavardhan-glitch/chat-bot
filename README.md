@@ -136,8 +136,8 @@ Please open issues for bugs or feature requests.
 
 ## Contact
 
-- GitHub: https://github.com/hemanathchowdary
-- Email: hemanathchowdary18@gmail.com
-- Phone: +91 9111343134
+- GitHub: https://github.com/nagavardhan-glitch
+- Email: nagav6010@gmail.com
+- Phone: +91 85209698922
 
 Made with ❤️ — a merge of developer craft and AI.
